@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official contact page of Bibhas C. Das, Chief Manager, LIC of India, Coochbehar Branch." />
+  <title>Bibhas C. Das | Chief Manager | LIC of India</title>
+  <style>
+    /* ── Reset ── */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* ── Tokens ── */
+    :root {
+      --blue:      #003087;
+      --blue-dark: #00205c;
+      --gold:      #C9A84C;
+      --gold-lt:   #f0d68a;
+      --white:     #ffffff;
+      --bg:        #eef1f8;
+      --text:      #1a1a2e;
+      --muted:     #5a6070;
+      --radius:    12px;
+      --shadow:    0 8px 40px rgba(0, 48, 135, 0.18);
+    }
+
+    /* ── Layout ── */
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      max-width: 460px;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    /* ── Header ── */
+    .card__header {
+      background: var(--blue);
+      padding: 2.25rem 2rem 1.75rem;
+      text-align: center;
+      border-bottom: 5px solid var(--gold);
+      position: relative;
+    }
+
+    /* LIC Lamp SVG */
+    .lic-logo {
+      display: block;
+      margin: 0 auto 1rem;
+      width: 60px;
+      height: 60px;
+    }
+
+    .header__org {
+      color: var(--gold);
+      font-size: 0.72rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    /* ── Body ── */
+    .card__body {
+      padding: 2rem 2rem 1.5rem;
+    }
+
+    .profile__name {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--blue);
+      text-align: center;
+      letter-spacing: 0.5px;
+      font-family: Georgia, 'Times New Roman', serif;
+    }
+
+    .profile__title {
+      margin-top: 0.3rem;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--gold);
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    .profile__branch {
+      margin-top: 0.25rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* ── Divider ── */
+    .divider {
+      border: none;
+      border-top: 1px solid #dde3ef;
+      margin: 1.5rem 0;
+    }
+
+    /* ── Contact list ── */
+    .contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .contact-item__icon {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      fill: var(--blue);
+      margin-top: 1px;
+    }
+
+    .contact-item address {
+      font-style: normal;
+    }
+
+    .contact-item a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .contact-item a:hover {
+      color: var(--blue);
+      text-decoration: underline;
+    }
+
+    .contact-item a:focus-visible {
+      color: var(--blue);
+      text-decoration: underline;
+      outline: 3px solid var(--gold);
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+
+    /* ── WhatsApp button ── */
+    .btn-whatsapp {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      margin-top: 1.75rem;
+      padding: 0.9rem 1.5rem;
+      background: #25D366;
+      color: var(--white);
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      letter-spacing: 0.4px;
+      transition: background 0.2s;
+    }
+
+    .btn-whatsapp:hover {
+      background: #1db954;
+    }
+
+    .btn-whatsapp:focus-visible {
+      background: #1db954;
+      outline: 3px solid var(--gold-lt);
+      outline-offset: 2px;
+    }
+
+    .btn-whatsapp__icon {
+      width: 22px;
+      height: 22px;
+      fill: var(--white);
+      flex-shrink: 0;
+    }
+
+    /* ── Footer ── */
+    .card__footer {
+      background: var(--blue-dark);
+      padding: 0.85rem 1rem;
+      text-align: center;
+      font-size: 0.72rem;
+      color: rgba(255, 255, 255, 0.85);
+      letter-spacing: 0.5px;
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 480px) {
+      .card {
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      .card__body {
+        padding: 1.5rem 1.25rem;
+      }
+
+      .profile__name {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+  <article class="card">
+
+    <!-- ══ HEADER ══ -->
+    <header class="card__header">
+
+      <!--
+        LIC of India — Lamp / Torch symbol (simplified SVG).
+        No external image dependency — renders offline too.
+      -->
+      <svg
+        class="lic-logo"
+        viewBox="0 0 60 72"
+        xmlns="http://www.w3.org/2000/svg"
+        role="img"
+        aria-label="LIC of India lamp logo"
+      >
+        <!-- Outer flame -->
+        <ellipse cx="30" cy="16" rx="11" ry="16" fill="#C9A84C" />
+        <!-- Inner flame highlight -->
+        <ellipse cx="30" cy="18" rx="6"  ry="10" fill="#FFD98E" />
+        <!-- Lamp bowl -->
+        <path d="M18 30 Q30 38 42 30 L38 26 Q30 32 22 26 Z" fill="#C9A84C" />
+        <!-- Stem -->
+        <rect x="27" y="36" width="6" height="18" rx="3" fill="#C9A84C" />
+        <!-- Base bar -->
+        <rect x="18" y="54" width="24" height="5"  rx="2.5" fill="#C9A84C" />
+        <!-- Base foot -->
+        <rect x="13" y="59" width="34" height="4"  rx="2"   fill="#C9A84C" />
+      </svg>
+
+      <p class="header__org">LIC of India</p>
+    </header>
+
+    <!-- ══ BODY ══ -->
+    <section class="card__body">
+
+      <h1 class="profile__name">Bibhas C. Das</h1>
+      <p class="profile__title">Chief Manager</p>
+      <p class="profile__branch">Coochbehar Branch</p>
+
+      <hr class="divider" />
+
+      <ul class="contact-list">
+
+        <!-- Address -->
+        <li class="contact-item">
+          <svg class="contact-item__icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75
+              7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12
+              6.5a2.5 2.5 0 0 1 0 5z"/>
+          </svg>
+          <address>
+            LIC of India, Coochbehar Branch<br />
+            PVNN Road, Coochbehar&nbsp;&ndash;&nbsp;736&nbsp;101
+          </address>
+        </li>
+
+        <!-- Phone -->
+        <li class="contact-item">
+          <svg class="contact-item__icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1
+              1 0 0 1 1.01-.24c1.12.45 2.33.69 3.58.69a1 1 0 0 1 1
+              1V20a1 1 0 0 1-1 1C9.61 21 3 14.39 3 6a1 1 0 0 1
+              1-1h3.5a1 1 0 0 1 1 1c0 1.25.24 2.45.69
+              3.57a1 1 0 0 1-.25 1.02l-2.32 2.2z"/>
+          </svg>
+          <a href="tel:+917980204250">+91&nbsp;79802&nbsp;04250</a>
+        </li>
+
+        <!-- Email -->
+        <li class="contact-item">
+          <svg class="contact-item__icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2
+              2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0
+              4-8 5-8-5V6l8 5 8-5v2z"/>
+          </svg>
+          <a href="mailto:bibhas.cdas@licindia.com">bibhas.cdas@licindia.com</a>
+        </li>
+
+      </ul>
+
+      <!-- WhatsApp CTA -->
+      <a
+        class="btn-whatsapp"
+        href="https://wa.me/917980204250"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat on WhatsApp (opens in a new tab)"
+      >
+        <!-- WhatsApp brand icon -->
+        <svg class="btn-whatsapp__icon" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M16 2.938C8.82 2.938 3 8.756 3 15.938c0
+            2.328.64 4.505 1.75 6.375L3 29l6.875-1.75A13.02
+            13.02 0 0 0 16 28.938c7.18 0 13-5.818
+            13-13S23.18 2.938 16 2.938zm6.438
+            18.124c-.27.757-1.574 1.445-2.148
+            1.48-.574.034-1.133.27-3.816-.797-3.27-1.316-5.375-4.652-5.535-4.867-.16-.215-1.3-1.73-1.3-3.3
+            0-1.57.824-2.344 1.117-2.664.293-.32.637-.4.848-.4l.613.012c.196.01.46-.075.72.547.266.63.906
+            2.188.984 2.348.078.16.13.348.024.559-.105.21-.16.34-.316.523-.157.184-.33.41-.473.551-.156.157-.32.328-.137.645.183.316.812
+            1.34 1.742 2.17 1.195 1.066 2.203 1.395 2.52
+            1.551.316.156.5.13.684-.078.183-.207.785-.918
+            .996-1.234.207-.316.414-.265.699-.16.285.106
+            1.812.855 2.125 1.012.313.156.52.234.597.363.078.13.078.75-.19
+            1.508z"/>
+        </svg>
+        Chat on WhatsApp
+      </a>
+
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer class="card__footer">
+      <p>Life Insurance Corporation of India &mdash; Coochbehar Branch</p>
+    </footer>
+
+  </article>
+  </main>
+
+</body>
+</html>
